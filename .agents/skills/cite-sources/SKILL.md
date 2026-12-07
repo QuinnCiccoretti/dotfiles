@@ -1,6 +1,6 @@
 ---
 name: cite-sources
-description: restate an explanation with references to code
+description: restate an explanation with references to the important behaviours defined in files
 ---
 
 # Cite Sources
