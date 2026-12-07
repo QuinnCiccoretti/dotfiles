@@ -1,2 +1,7 @@
 [font]
 size = 20
+
+[general]
+import = [
+    "~/.config/alacritty/themes/themes/github_dark_high_contrast.toml"
+]
